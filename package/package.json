@@ -3,11 +3,7 @@
   "version": "0.1.0",
   "type": "fhir.template",
   "license": "CC0-1.0",
-  "description": "Experimental FHIR IG template with a just-the-docs look, based on fhir2.base.template",
+  "description": "Experimental FHIR IG template with a just-the-docs look; self-contained, with the content of fhir2.base.template 1.1.0 included",
   "author": "costateixeira",
-  "canonical": "https://github.com/costateixeira/newIGTemplate",
-  "base": "fhir2.base.template",
-  "dependencies": {
-    "fhir2.base.template": "current"
-  }
+  "canonical": "https://github.com/costateixeira/newIGTemplate"
 }
